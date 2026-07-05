@@ -1,0 +1,3 @@
+M001,Naufal Zaidan Arzi,Mahasiswa
+D001,Pak Rangga,Dosen
+K001,Bu Rina,Karyawan
